@@ -1,0 +1,27 @@
+{
+  "schema": "incident-snapshot-v1",
+  "version_created_at": "2026-12-01T17:30:27-08:00",
+  "source_message_id": "<1xuAvwUrRnONLHJlA-5LQw@geopod-ismtpd-38>",
+  "incident": {
+    "id": "inc-20261201T173027-delayed-train-421-northbound-is-running-about-10-minutes-lat-1xuavwurrnonlhjla-5lqw-g",
+    "title": "Delayed Train 421 northbound is running about 10 minutes late approaching Millbrae",
+    "severity": "minor",
+    "status": "investigating",
+    "started_at": "2026-12-01T17:33:00-08:00",
+    "resolved_at": "2026-12-01T17:43:00-08:00",
+    "affected_segments": [
+      "Northbound"
+    ],
+    "summary": "Start: 12/01/26 5:33 PM | End: 12/01/26 5:43 PM",
+    "updates": [
+      {
+        "timestamp": "2026-12-01T17:30:27-08:00",
+        "state": "degraded",
+        "message": "Delayed: Train 421 northbound is running about 10 minutes late\r\n approaching Millbrae.",
+        "source_message_id": "<1xuAvwUrRnONLHJlA-5LQw@geopod-ismtpd-38>"
+      }
+    ],
+    "ingestion_key": "delayed-train-421-northbound-is-running-about-10-minutes-lat",
+    "version_created_at": "2026-12-01T17:30:27-08:00"
+  }
+}

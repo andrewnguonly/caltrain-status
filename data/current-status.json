@@ -2,7 +2,7 @@
   "service_name": "Caltrain",
   "overall_status": "critical",
   "status_message": "Effect: No Service | Cause: Other Cause | Start: 11/25/26 7:52 AM | End: 11/25/26 9:29 AM",
-  "updated_at": "2026-12-01T02:18:16-08:00",
+  "updated_at": "2026-12-02T00:03:39-08:00",
   "active_incident_ids": [
     "inc-20261125T075329-cancelled-tran-111-northbound-is-cancelled-train-113-will-ac-jzgnx8wwssihupha78riuw-g",
     "inc-20261116T064428-cancelled-tran-409-northbound-is-cancelled-train-113-will-ac-qwjg12ncrx2htjxiwazmnw-g",
@@ -52,6 +52,8 @@
     "inc-20260226T114010-delayed-train-123-is-delayed-by-45-minutes-uonpcax0qs6f8hmtyvpw0w-g",
     "inc-20260226T113910-delayed-train-123-is-delayed-by-45-minutes-pjgfxlj8slkaiim6nczmna-g",
     "inc-20260226T105912-delayed-train-123-is-delayed-by-30-minutes-e9bemsnuq8ubrul42hw-aq-g",
+    "inc-20261201T230729-single-tracking-train-173-will-board-on-the-southbound-platf-uu6ao8rtcy6t-4plmpbka-ge",
+    "inc-20261201T173027-delayed-train-421-northbound-is-running-about-10-minutes-lat-1xuavwurrnonlhjla-5lqw-g",
     "inc-20261130T194629-delayed-train-429-northbound-is-running-about-10-minutes-lat-h-8dwddws1uqdyt-mbhvkg-g",
     "inc-20261127T061126-platform-change-train-111-will-depart-from-platform-8-at-san-drqln5rfruualrjht0-sna-g",
     "inc-20261127T062330-platform-change-train-109-will-depart-from-platform-4-at-san-xfs2fva0rf-nulvpzbxoea-g",
@@ -2890,6 +2892,8 @@
     "data/incidents/2026-11/20261127T041827-platform-change-train-109-will-d-jjm2q-b9sqsocypbjaujrq-g.json",
     "data/incidents/2026-11/20261127T061126-platform-change-train-111-will-d-drqln5rfruualrjht0-sna-g.json",
     "data/incidents/2026-11/20261127T062330-platform-change-train-109-will-d-xfs2fva0rf-nulvpzbxoea-g.json",
-    "data/incidents/2026-11/20261130T194629-delayed-train-429-northbound-is--h-8dwddws1uqdyt-mbhvkg-g.json"
+    "data/incidents/2026-11/20261130T194629-delayed-train-429-northbound-is--h-8dwddws1uqdyt-mbhvkg-g.json",
+    "data/incidents/2026-12/20261201T173027-delayed-train-421-northbound-is--1xuavwurrnonlhjla-5lqw-g.json",
+    "data/incidents/2026-12/20261201T230729-single-tracking-train-173-will-b-uu6ao8rtcy6t-4plmpbka-ge.json"
   ]
 }
