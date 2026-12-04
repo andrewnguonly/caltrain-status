@@ -1,0 +1,27 @@
+{
+  "schema": "incident-snapshot-v1",
+  "version_created_at": "2026-12-03T18:33:27-08:00",
+  "source_message_id": "<Y7vt-WbpRAyDFfQP2u22sg@geopod-ismtpd-38>",
+  "incident": {
+    "id": "inc-20261203T183327-delayed-train-527-northbound-is-running-about-10-minutes-lat-y7vt-wbpraydffqp2u22sg-g",
+    "title": "Delayed Train 527 northbound is running about 10 minutes late approaching Mountain View",
+    "severity": "minor",
+    "status": "investigating",
+    "started_at": "2026-12-03T18:36:00-08:00",
+    "resolved_at": "2026-12-03T18:46:00-08:00",
+    "affected_segments": [
+      "Northbound"
+    ],
+    "summary": "Start: 12/03/26 6:36 PM | End: 12/03/26 6:46 PM",
+    "updates": [
+      {
+        "timestamp": "2026-12-03T18:33:27-08:00",
+        "state": "degraded",
+        "message": "Delayed: Train 527 northbound is running about 10 minutes late\r\n approaching Mountain View.",
+        "source_message_id": "<Y7vt-WbpRAyDFfQP2u22sg@geopod-ismtpd-38>"
+      }
+    ],
+    "ingestion_key": "delayed-train-527-northbound-is-running-about-10-minutes-lat",
+    "version_created_at": "2026-12-03T18:33:27-08:00"
+  }
+}

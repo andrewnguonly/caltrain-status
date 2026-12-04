@@ -1,0 +1,28 @@
+{
+  "schema": "incident-snapshot-v1",
+  "version_created_at": "2026-12-03T22:41:30-08:00",
+  "source_message_id": "<bvIuNSJnQrim77pH7x0C3g@geopod-ismtpd-5>",
+  "incident": {
+    "id": "inc-20261203T224130-single-tracking-train-171-will-board-on-the-southbound-platf-bviunsjnqrim77ph7x0c3g-g",
+    "title": "Single Tracking Train 171 will board on the Southbound platform at Palo Alto and California Ave Stations",
+    "severity": "minor",
+    "status": "investigating",
+    "started_at": "2026-12-03T22:39:00-08:00",
+    "resolved_at": "2026-12-03T23:00:00-08:00",
+    "affected_segments": [
+      "Southbound",
+      "Palo Alto and California Ave Stations"
+    ],
+    "summary": "Effect: Modified Service | Cause: Unknown Cause | Location: Palo Alto and California Ave Stations | Start: 12/03/26 10:39 PM | End: 12/03/26 11:00 PM",
+    "updates": [
+      {
+        "timestamp": "2026-12-03T22:41:30-08:00",
+        "state": "degraded",
+        "message": "Single Tracking: Train 171 will board on the Southbound platform at\r\n Palo Alto and California Ave Stations | Effect: Modified Service | Cause: Unknown Cause",
+        "source_message_id": "<bvIuNSJnQrim77pH7x0C3g@geopod-ismtpd-5>"
+      }
+    ],
+    "ingestion_key": "single-tracking-train-171-will-board-on-the-southbound-platf",
+    "version_created_at": "2026-12-03T22:41:30-08:00"
+  }
+}
