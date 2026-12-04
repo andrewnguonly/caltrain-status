@@ -1,0 +1,27 @@
+{
+  "schema": "incident-snapshot-v1",
+  "version_created_at": "2026-12-04T10:03:27-08:00",
+  "source_message_id": "<NIRsd3svQzOo__IWVSm4dg@geopod-ismtpd-35>",
+  "incident": {
+    "id": "inc-20261204T100327-delayed-train-119-northbound-is-running-about-10-minutes-lat-nirsd3svqzoo-iwvsm4dg-ge",
+    "title": "Delayed Train 119 northbound is running about 10 minutes late approaching Redwood City",
+    "severity": "minor",
+    "status": "investigating",
+    "started_at": "2026-12-04T10:03:00-08:00",
+    "resolved_at": "2026-12-04T10:13:00-08:00",
+    "affected_segments": [
+      "Northbound"
+    ],
+    "summary": "Start: 12/04/26 10:03 AM | End: 12/04/26 10:13 AM",
+    "updates": [
+      {
+        "timestamp": "2026-12-04T10:03:27-08:00",
+        "state": "degraded",
+        "message": "Delayed: Train 119 northbound is running about 10 minutes late\r\n approaching Redwood City.",
+        "source_message_id": "<NIRsd3svQzOo__IWVSm4dg@geopod-ismtpd-35>"
+      }
+    ],
+    "ingestion_key": "delayed-train-119-northbound-is-running-about-10-minutes-lat",
+    "version_created_at": "2026-12-04T10:03:27-08:00"
+  }
+}
