@@ -2,7 +2,7 @@
   "service_name": "Caltrain",
   "overall_status": "critical",
   "status_message": "Effect: No Service | Cause: Other Cause | Start: 11/25/26 7:52 AM | End: 11/25/26 9:29 AM",
-  "updated_at": "2026-12-03T23:07:06-08:00",
+  "updated_at": "2026-12-04T07:51:36-08:00",
   "active_incident_ids": [
     "inc-20261125T075329-cancelled-tran-111-northbound-is-cancelled-train-113-will-ac-jzgnx8wwssihupha78riuw-g",
     "inc-20261116T064428-cancelled-tran-409-northbound-is-cancelled-train-113-will-ac-qwjg12ncrx2htjxiwazmnw-g",
@@ -52,6 +52,8 @@
     "inc-20260226T114010-delayed-train-123-is-delayed-by-45-minutes-uonpcax0qs6f8hmtyvpw0w-g",
     "inc-20260226T113910-delayed-train-123-is-delayed-by-45-minutes-pjgfxlj8slkaiim6nczmna-g",
     "inc-20260226T105912-delayed-train-123-is-delayed-by-30-minutes-e9bemsnuq8ubrul42hw-aq-g",
+    "inc-20261204T051627-platform-change-train-405-northbound-will-depart-from-platfo-fdtifgcdthu32wtn1afg-w-g",
+    "inc-20261204T041427-platform-change-train-401-northbound-will-depart-from-platfo-mhlfunxltcuw3qr9j4gfca-g",
     "inc-20261203T224227-single-tracking-train-173-will-board-on-the-southbound-platf-35mtsgtzraqrjsenarryra-g",
     "inc-20261203T224130-single-tracking-train-171-will-board-on-the-southbound-platf-bviunsjnqrim77ph7x0c3g-g",
     "inc-20261203T183327-delayed-train-527-northbound-is-running-about-10-minutes-lat-y7vt-wbpraydffqp2u22sg-g",
@@ -2906,6 +2908,8 @@
     "data/incidents/2026-12/20261203T173327-delayed-train-523-northbound-is--rei-pqmst1c3pdz-8h4zig-g.json",
     "data/incidents/2026-12/20261203T183327-delayed-train-527-northbound-is--y7vt-wbpraydffqp2u22sg-g.json",
     "data/incidents/2026-12/20261203T224130-single-tracking-train-171-will-b-bviunsjnqrim77ph7x0c3g-g.json",
-    "data/incidents/2026-12/20261203T224227-single-tracking-train-173-will-b-35mtsgtzraqrjsenarryra-g.json"
+    "data/incidents/2026-12/20261203T224227-single-tracking-train-173-will-b-35mtsgtzraqrjsenarryra-g.json",
+    "data/incidents/2026-12/20261204T041427-platform-change-train-401-northb-mhlfunxltcuw3qr9j4gfca-g.json",
+    "data/incidents/2026-12/20261204T051627-platform-change-train-405-northb-fdtifgcdthu32wtn1afg-w-g.json"
   ]
 }

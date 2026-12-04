@@ -1,0 +1,28 @@
+{
+  "schema": "incident-snapshot-v1",
+  "version_created_at": "2026-12-04T04:14:27-08:00",
+  "source_message_id": "<MHLfUNXLTcuW3QR9j4gFCA@geopod-ismtpd-5>",
+  "incident": {
+    "id": "inc-20261204T041427-platform-change-train-401-northbound-will-depart-from-platfo-mhlfunxltcuw3qr9j4gfca-g",
+    "title": "Platform change Train 401 northbound will depart from platform 8 at San Jose Diridon",
+    "severity": "minor",
+    "status": "investigating",
+    "started_at": "2026-12-04T04:14:27-08:00",
+    "resolved_at": "2026-12-04T05:43:00-08:00",
+    "affected_segments": [
+      "Northbound",
+      "San Jose Diridon"
+    ],
+    "summary": "Effect: Other Effect | Cause: Other Cause | Location: San Jose Diridon | Start: * End Date * | End: 12/04/26 5:43 AM",
+    "updates": [
+      {
+        "timestamp": "2026-12-04T04:14:27-08:00",
+        "state": "degraded",
+        "message": "Platform change: Train 401 northbound will depart from platform 8 at\r\n San Jose Diridon. | Effect: Other Effect | Cause: Other Cause",
+        "source_message_id": "<MHLfUNXLTcuW3QR9j4gFCA@geopod-ismtpd-5>"
+      }
+    ],
+    "ingestion_key": "platform-change-train-401-northbound-will-depart-from-platfo",
+    "version_created_at": "2026-12-04T04:14:27-08:00"
+  }
+}
