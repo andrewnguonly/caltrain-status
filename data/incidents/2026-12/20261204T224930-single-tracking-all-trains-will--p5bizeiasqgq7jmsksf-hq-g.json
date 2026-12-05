@@ -1,0 +1,28 @@
+{
+  "schema": "incident-snapshot-v1",
+  "version_created_at": "2026-12-04T22:49:30-08:00",
+  "source_message_id": "<P5bizeIaSQGQ7jmskSF_hQ@geopod-ismtpd-4>",
+  "incident": {
+    "id": "inc-20261204T224930-single-tracking-all-trains-will-board-on-the-southbound-plat-p5bizeiasqgq7jmsksf-hq-g",
+    "title": "Single Tracking All Trains will board on the southbound platform at Palo Alto and California Avenue",
+    "severity": "minor",
+    "status": "investigating",
+    "started_at": "2026-12-04T22:48:00-08:00",
+    "resolved_at": "2026-12-04T23:59:00-08:00",
+    "affected_segments": [
+      "Southbound",
+      "Palo Alto and California Avenue"
+    ],
+    "summary": "Effect: Modified Service | Cause: Other Cause | Location: Palo Alto and California Avenue | Start: 12/04/26 10:48 PM | End: 12/04/26 11:59 PM",
+    "updates": [
+      {
+        "timestamp": "2026-12-04T22:49:30-08:00",
+        "state": "degraded",
+        "message": "Single Tracking: All Trains will board on the southbound platform at\r\n Palo Alto and California Avenue | Effect: Modified Service | Cause: Other Cause",
+        "source_message_id": "<P5bizeIaSQGQ7jmskSF_hQ@geopod-ismtpd-4>"
+      }
+    ],
+    "ingestion_key": "single-tracking-all-trains-will-board-on-the-southbound-plat",
+    "version_created_at": "2026-12-04T22:49:30-08:00"
+  }
+}
