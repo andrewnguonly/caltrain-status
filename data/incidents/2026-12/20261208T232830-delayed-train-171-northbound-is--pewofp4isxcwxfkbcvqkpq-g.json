@@ -1,0 +1,27 @@
+{
+  "schema": "incident-snapshot-v1",
+  "version_created_at": "2026-12-08T23:28:30-08:00",
+  "source_message_id": "<PeWOFp4ISXCWxfKbcVQKpQ@geopod-ismtpd-17>",
+  "incident": {
+    "id": "inc-20261208T232830-delayed-train-171-northbound-is-running-about-10-minutes-lat-pewofp4isxcwxfkbcvqkpq-g",
+    "title": "Delayed Train 171 northbound is running about 10 minutes late approaching San Bruno",
+    "severity": "minor",
+    "status": "investigating",
+    "started_at": "2026-12-08T23:29:00-08:00",
+    "resolved_at": "2026-12-08T23:39:00-08:00",
+    "affected_segments": [
+      "Northbound"
+    ],
+    "summary": "Start: 12/08/26 11:29 PM | End: 12/08/26 11:39 PM",
+    "updates": [
+      {
+        "timestamp": "2026-12-08T23:28:30-08:00",
+        "state": "degraded",
+        "message": "Delayed: Train 171 northbound is running about 10 minutes late\r\n approaching San Bruno.",
+        "source_message_id": "<PeWOFp4ISXCWxfKbcVQKpQ@geopod-ismtpd-17>"
+      }
+    ],
+    "ingestion_key": "delayed-train-171-northbound-is-running-about-10-minutes-lat",
+    "version_created_at": "2026-12-08T23:28:30-08:00"
+  }
+}

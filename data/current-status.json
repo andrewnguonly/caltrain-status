@@ -1,9 +1,10 @@
 {
   "service_name": "Caltrain",
   "overall_status": "critical",
-  "status_message": "Effect: No Service | Cause: Other Cause | Start: 11/25/26 7:52 AM | End: 11/25/26 9:29 AM",
-  "updated_at": "2026-12-08T11:56:15-08:00",
+  "status_message": "Effect: No Service | Cause: Other Cause | Start: * End Date * | End: 12/09/26 7:43 AM",
+  "updated_at": "2026-12-09T10:16:11-08:00",
   "active_incident_ids": [
+    "inc-20261209T052328-cancelled-train-409-northbound-is-cancelled-train-113-will-a-c-nkpuw-r3kbmte60y8rtw-g",
     "inc-20261125T075329-cancelled-tran-111-northbound-is-cancelled-train-113-will-ac-jzgnx8wwssihupha78riuw-g",
     "inc-20261116T064428-cancelled-tran-409-northbound-is-cancelled-train-113-will-ac-qwjg12ncrx2htjxiwazmnw-g",
     "inc-20261105T125627-cancelled-train-127-northbound-is-cancelled-train-129-will-a-8wgxyewkrqow1oxuwb1ekw-g",
@@ -52,6 +53,15 @@
     "inc-20260226T114010-delayed-train-123-is-delayed-by-45-minutes-uonpcax0qs6f8hmtyvpw0w-g",
     "inc-20260226T113910-delayed-train-123-is-delayed-by-45-minutes-pjgfxlj8slkaiim6nczmna-g",
     "inc-20260226T105912-delayed-train-123-is-delayed-by-30-minutes-e9bemsnuq8ubrul42hw-aq-g",
+    "inc-20261209T090727-delayed-train-113-northbound-is-running-about-22-minutes-lat-mcwbwubcshiaw1dpg4poga-g",
+    "inc-20261209T085527-order-change-train-113-northbound-delayed-train-511-will-be--g55dgkn1qh26s4bwude32q-g",
+    "inc-20261209T082328-delayed-train-113-northbound-is-running-about-10-minutes-lat-lgexhj-mte2fjyku932ugw-g",
+    "inc-20261209T075128-delayed-train-109-northbound-is-running-about-15-minutes-lat-rjia9q00s1kpvscml4z75a-g",
+    "inc-20261209T070728-delayed-train-109-northbound-is-running-about-10-minutes-lat-cjccs75qskqcmt5vawjopg-g",
+    "inc-20261209T043631-platform-change-train-107-northbound-will-depart-from-platfo-1qt90tsqtsglcbpqkzkbpw-g",
+    "inc-20261209T043530-platform-change-train-103-northbound-will-depart-from-platfo-k1em88essszxvi6nrjm5g-ge",
+    "inc-20261208T232830-delayed-train-171-northbound-is-running-about-10-minutes-lat-pewofp4isxcwxfkbcvqkpq-g",
+    "inc-20261208T222330-delayed-train-167-northbound-is-running-about-10-minutes-lat-bssdi4krt2s2cywbjx80gq-g",
     "inc-20261208T043828-platform-change-train-507-northbound-will-depart-from-platfo-yysl-zwbrs-jlpw5oaqutw-g",
     "inc-20261208T043728-platform-change-train-107-northbound-will-depart-from-platfo-mqc-wy1ps-cupktcxzxwuq-g",
     "inc-20261208T043630-platform-change-train-101-northbound-will-depart-from-platfo-u-v8d9n-rm2-7yyjre4xhw-g",
@@ -2932,6 +2942,16 @@
     "data/incidents/2026-12/20261208T043627-platform-change-train-401-northb-86jzikaxshqhp-dhs4dt0w-g.json",
     "data/incidents/2026-12/20261208T043630-platform-change-train-101-northb-u-v8d9n-rm2-7yyjre4xhw-g.json",
     "data/incidents/2026-12/20261208T043728-platform-change-train-107-northb-mqc-wy1ps-cupktcxzxwuq-g.json",
-    "data/incidents/2026-12/20261208T043828-platform-change-train-507-northb-yysl-zwbrs-jlpw5oaqutw-g.json"
+    "data/incidents/2026-12/20261208T043828-platform-change-train-507-northb-yysl-zwbrs-jlpw5oaqutw-g.json",
+    "data/incidents/2026-12/20261208T222330-delayed-train-167-northbound-is--bssdi4krt2s2cywbjx80gq-g.json",
+    "data/incidents/2026-12/20261208T232830-delayed-train-171-northbound-is--pewofp4isxcwxfkbcvqkpq-g.json",
+    "data/incidents/2026-12/20261209T043530-platform-change-train-103-northb-k1em88essszxvi6nrjm5g-ge.json",
+    "data/incidents/2026-12/20261209T043631-platform-change-train-107-northb-1qt90tsqtsglcbpqkzkbpw-g.json",
+    "data/incidents/2026-12/20261209T052328-cancelled-train-409-northbound-i-c-nkpuw-r3kbmte60y8rtw-g.json",
+    "data/incidents/2026-12/20261209T070728-delayed-train-109-northbound-is--cjccs75qskqcmt5vawjopg-g.json",
+    "data/incidents/2026-12/20261209T075128-delayed-train-109-northbound-is--rjia9q00s1kpvscml4z75a-g.json",
+    "data/incidents/2026-12/20261209T082328-delayed-train-113-northbound-is--lgexhj-mte2fjyku932ugw-g.json",
+    "data/incidents/2026-12/20261209T085527-order-change-train-113-northboun-g55dgkn1qh26s4bwude32q-g.json",
+    "data/incidents/2026-12/20261209T090727-delayed-train-113-northbound-is--mcwbwubcshiaw1dpg4poga-g.json"
   ]
 }
