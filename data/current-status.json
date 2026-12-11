@@ -2,7 +2,7 @@
   "service_name": "Caltrain",
   "overall_status": "critical",
   "status_message": "Effect: No Service | Cause: Other Cause | Start: * End Date * | End: 12/09/26 7:43 AM",
-  "updated_at": "2026-12-09T23:39:32-08:00",
+  "updated_at": "2026-12-11T07:46:10-08:00",
   "active_incident_ids": [
     "inc-20261209T052328-cancelled-train-409-northbound-is-cancelled-train-113-will-a-c-nkpuw-r3kbmte60y8rtw-g",
     "inc-20261125T075329-cancelled-tran-111-northbound-is-cancelled-train-113-will-ac-jzgnx8wwssihupha78riuw-g",
@@ -53,6 +53,7 @@
     "inc-20260226T114010-delayed-train-123-is-delayed-by-45-minutes-uonpcax0qs6f8hmtyvpw0w-g",
     "inc-20260226T113910-delayed-train-123-is-delayed-by-45-minutes-pjgfxlj8slkaiim6nczmna-g",
     "inc-20260226T105912-delayed-train-123-is-delayed-by-30-minutes-e9bemsnuq8ubrul42hw-aq-g",
+    "inc-20261211T055528-platform-change-train-503-will-depart-from-platform-4-at-san-dmkp7hiltnm2ym0fkjyrma-g",
     "inc-20261209T183427-delayed-train-151-northbound-is-running-about-21-minutes-lat-uzmjdk5-svmwmww0ay-llw-g",
     "inc-20261209T175027-delayed-train-151-northbound-is-running-about-10-minutes-lat-h-ag1wjoriogubrgfinzcg-g",
     "inc-20261209T090727-delayed-train-113-northbound-is-running-about-22-minutes-lat-mcwbwubcshiaw1dpg4poga-g",
@@ -2956,6 +2957,7 @@
     "data/incidents/2026-12/20261209T085527-order-change-train-113-northboun-g55dgkn1qh26s4bwude32q-g.json",
     "data/incidents/2026-12/20261209T090727-delayed-train-113-northbound-is--mcwbwubcshiaw1dpg4poga-g.json",
     "data/incidents/2026-12/20261209T175027-delayed-train-151-northbound-is--h-ag1wjoriogubrgfinzcg-g.json",
-    "data/incidents/2026-12/20261209T183427-delayed-train-151-northbound-is--uzmjdk5-svmwmww0ay-llw-g.json"
+    "data/incidents/2026-12/20261209T183427-delayed-train-151-northbound-is--uzmjdk5-svmwmww0ay-llw-g.json",
+    "data/incidents/2026-12/20261211T055528-platform-change-train-503-will-d-dmkp7hiltnm2ym0fkjyrma-g.json"
   ]
 }

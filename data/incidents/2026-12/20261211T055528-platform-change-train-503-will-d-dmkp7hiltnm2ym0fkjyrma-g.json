@@ -1,0 +1,27 @@
+{
+  "schema": "incident-snapshot-v1",
+  "version_created_at": "2026-12-11T05:55:28-08:00",
+  "source_message_id": "<DMKp7HIlTnm2yM0fkJyrmA@geopod-ismtpd-14>",
+  "incident": {
+    "id": "inc-20261211T055528-platform-change-train-503-will-depart-from-platform-4-at-san-dmkp7hiltnm2ym0fkjyrma-g",
+    "title": "Platform change Train 503 will depart from platform 4 at San Jose Diridon",
+    "severity": "minor",
+    "status": "investigating",
+    "started_at": "2026-12-11T05:54:00-08:00",
+    "resolved_at": "2026-12-11T06:22:00-08:00",
+    "affected_segments": [
+      "System-wide"
+    ],
+    "summary": "Effect: Modified Service | Cause: Other Cause | Start: 12/11/26 5:54 AM | End: 12/11/26 6:22 AM",
+    "updates": [
+      {
+        "timestamp": "2026-12-11T05:55:28-08:00",
+        "state": "degraded",
+        "message": "Platform change: Train 503 will depart from platform 4 at San Jose\r\n Diridon | Effect: Modified Service | Cause: Other Cause",
+        "source_message_id": "<DMKp7HIlTnm2yM0fkJyrmA@geopod-ismtpd-14>"
+      }
+    ],
+    "ingestion_key": "platform-change-train-503-will-depart-from-platform-4-at-san",
+    "version_created_at": "2026-12-11T05:55:28-08:00"
+  }
+}
