@@ -1,0 +1,27 @@
+{
+  "schema": "incident-snapshot-v1",
+  "version_created_at": "2026-12-11T20:12:26-08:00",
+  "source_message_id": "<HfAnYZncS7qgvSna19N-sA@geopod-ismtpd-19>",
+  "incident": {
+    "id": "inc-20261211T201226-delayed-train-159-northbound-is-running-about-10-minutes-lat-hfanyzncs7qgvsna19n-sa-g",
+    "title": "Delayed Train 159 northbound is running about 10 minutes late approaching Hillsdale",
+    "severity": "minor",
+    "status": "investigating",
+    "started_at": "2026-12-11T20:12:00-08:00",
+    "resolved_at": "2026-12-11T20:22:00-08:00",
+    "affected_segments": [
+      "Northbound"
+    ],
+    "summary": "Start: 12/11/26 8:12 PM | End: 12/11/26 8:22 PM",
+    "updates": [
+      {
+        "timestamp": "2026-12-11T20:12:26-08:00",
+        "state": "degraded",
+        "message": "Delayed: Train 159 northbound is running about 10 minutes late\r\n approaching Hillsdale.",
+        "source_message_id": "<HfAnYZncS7qgvSna19N-sA@geopod-ismtpd-19>"
+      }
+    ],
+    "ingestion_key": "delayed-train-159-northbound-is-running-about-10-minutes-lat",
+    "version_created_at": "2026-12-11T20:12:26-08:00"
+  }
+}
