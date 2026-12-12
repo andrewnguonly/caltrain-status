@@ -1,0 +1,27 @@
+{
+  "schema": "incident-snapshot-v1",
+  "version_created_at": "2026-12-12T11:59:26-08:00",
+  "source_message_id": "<OF8iz4BpS3WFybrRpsVaxA@geopod-ismtpd-21>",
+  "incident": {
+    "id": "inc-20261212T115926-delayed-train-617-northbound-is-running-about-15-minutes-lat-of8iz4bps3wfybrrpsvaxa-g",
+    "title": "Delayed Train 617 northbound is running about 15 minutes late approaching Millbrae",
+    "severity": "minor",
+    "status": "investigating",
+    "started_at": "2026-12-12T11:54:00-08:00",
+    "resolved_at": "2026-12-12T12:09:00-08:00",
+    "affected_segments": [
+      "Northbound"
+    ],
+    "summary": "Start: 12/12/26 11:54 AM | End: 12/12/26 12:09 PM",
+    "updates": [
+      {
+        "timestamp": "2026-12-12T11:59:26-08:00",
+        "state": "degraded",
+        "message": "Delayed: Train 617 northbound is running about 15 minutes late\r\n approaching Millbrae.",
+        "source_message_id": "<OF8iz4BpS3WFybrRpsVaxA@geopod-ismtpd-21>"
+      }
+    ],
+    "ingestion_key": "delayed-train-617-northbound-is-running-about-15-minutes-lat",
+    "version_created_at": "2026-12-12T11:59:26-08:00"
+  }
+}

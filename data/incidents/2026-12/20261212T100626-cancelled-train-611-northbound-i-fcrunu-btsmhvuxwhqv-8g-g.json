@@ -1,0 +1,27 @@
+{
+  "schema": "incident-snapshot-v1",
+  "version_created_at": "2026-12-12T10:06:26-08:00",
+  "source_message_id": "<FCRUNu_bTsmhvuXwhQV_8g@geopod-ismtpd-16>",
+  "incident": {
+    "id": "inc-20261212T100626-cancelled-train-611-northbound-is-cancelled-train-613-will-a-fcrunu-btsmhvuxwhqv-8g-g",
+    "title": "Cancelled Train 611 northbound is cancelled Train 613 will accommodate passengers",
+    "severity": "critical",
+    "status": "investigating",
+    "started_at": "2026-12-12T10:04:00-08:00",
+    "resolved_at": "2026-12-12T10:46:00-08:00",
+    "affected_segments": [
+      "Northbound"
+    ],
+    "summary": "Effect: No Service | Cause: Other Cause | Start: 12/12/26 10:04 AM | End: 12/12/26 10:46 AM",
+    "updates": [
+      {
+        "timestamp": "2026-12-12T10:06:26-08:00",
+        "state": "critical",
+        "message": "Cancelled: Train 611 northbound is cancelled. Train 613 will\r\n accommodate passengers. | Effect: No Service | Cause: Other Cause",
+        "source_message_id": "<FCRUNu_bTsmhvuXwhQV_8g@geopod-ismtpd-16>"
+      }
+    ],
+    "ingestion_key": "cancelled-train-611-northbound-is-cancelled-train-613-will-a",
+    "version_created_at": "2026-12-12T10:06:26-08:00"
+  }
+}
