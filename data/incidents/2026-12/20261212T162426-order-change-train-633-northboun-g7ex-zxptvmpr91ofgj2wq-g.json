@@ -1,0 +1,27 @@
+{
+  "schema": "incident-snapshot-v1",
+  "version_created_at": "2026-12-12T16:24:26-08:00",
+  "source_message_id": "<G7eX_ZxPTVmpR91OFGj2WQ@geopod-ismtpd-13>",
+  "incident": {
+    "id": "inc-20261212T162426-order-change-train-633-northbound-delayed-train-635-will-run-g7ex-zxptvmpr91ofgj2wq-g",
+    "title": "Order change Train 633 northbound delayed train 635 will run ahead of train 633",
+    "severity": "minor",
+    "status": "investigating",
+    "started_at": "2026-12-12T16:22:00-08:00",
+    "resolved_at": "2026-12-12T16:45:00-08:00",
+    "affected_segments": [
+      "Northbound"
+    ],
+    "summary": "Effect: Modified Service | Cause: Medical Emergency | Start: 12/12/26 4:22 PM | End: 12/12/26 4:45 PM",
+    "updates": [
+      {
+        "timestamp": "2026-12-12T16:24:26-08:00",
+        "state": "degraded",
+        "message": "Order change: Train 633 northbound delayed, train 635 will run ahead\r\n of train 633. | Effect: Modified Service | Cause: Medical Emergency",
+        "source_message_id": "<G7eX_ZxPTVmpR91OFGj2WQ@geopod-ismtpd-13>"
+      }
+    ],
+    "ingestion_key": "order-change-train-633-northbound-delayed-train-635-will-run",
+    "version_created_at": "2026-12-12T16:24:26-08:00"
+  }
+}
