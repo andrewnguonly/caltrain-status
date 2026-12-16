@@ -1,0 +1,28 @@
+{
+  "schema": "incident-snapshot-v1",
+  "version_created_at": "2026-12-16T04:13:31-08:00",
+  "source_message_id": "<5AajGzsdSYKmg82Ka1iPNA@geopod-ismtpd-22>",
+  "incident": {
+    "id": "inc-20261216T041331-platform-change-train-103-northbound-will-depart-from-platfo-5aajgzsdsykmg82ka1ipna-g",
+    "title": "Platform change Train 103 northbound will depart from platform 7 at San Jose Diridon",
+    "severity": "minor",
+    "status": "investigating",
+    "started_at": "2026-12-16T04:12:00-08:00",
+    "resolved_at": "2026-12-16T05:10:00-08:00",
+    "affected_segments": [
+      "Northbound",
+      "San Jose Diridon"
+    ],
+    "summary": "Effect: Modified Service | Cause: Other Cause | Location: San Jose Diridon | Start: 12/16/26 4:12 AM | End: 12/16/26 5:10 AM",
+    "updates": [
+      {
+        "timestamp": "2026-12-16T04:13:31-08:00",
+        "state": "degraded",
+        "message": "Platform change: Train 103 northbound will depart from platform 7 at\r\n San Jose Diridon. | Effect: Modified Service | Cause: Other Cause",
+        "source_message_id": "<5AajGzsdSYKmg82Ka1iPNA@geopod-ismtpd-22>"
+      }
+    ],
+    "ingestion_key": "platform-change-train-103-northbound-will-depart-from-platfo",
+    "version_created_at": "2026-12-16T04:13:31-08:00"
+  }
+}
