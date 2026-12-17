@@ -1,0 +1,27 @@
+{
+  "schema": "incident-snapshot-v1",
+  "version_created_at": "2026-12-16T18:31:27-08:00",
+  "source_message_id": "<_5BSpUV3TW6E8iJlm4ReYw@geopod-ismtpd-18>",
+  "incident": {
+    "id": "inc-20261216T183127-delayed-train-425-northbound-is-running-about-33-minutes-lat-5bspuv3tw6e8ijlm4reyw-ge",
+    "title": "Delayed Train 425 northbound is running about 33 minutes late approaching Millbrae",
+    "severity": "minor",
+    "status": "investigating",
+    "started_at": "2026-12-16T18:33:00-08:00",
+    "resolved_at": "2026-12-16T19:06:00-08:00",
+    "affected_segments": [
+      "Northbound"
+    ],
+    "summary": "Start: 12/16/26 6:33 PM | End: 12/16/26 7:06 PM",
+    "updates": [
+      {
+        "timestamp": "2026-12-16T18:31:27-08:00",
+        "state": "degraded",
+        "message": "Delayed: Train 425 northbound is running about 33 minutes late\r\n approaching Millbrae.",
+        "source_message_id": "<_5BSpUV3TW6E8iJlm4ReYw@geopod-ismtpd-18>"
+      }
+    ],
+    "ingestion_key": "delayed-train-425-northbound-is-running-about-33-minutes-lat",
+    "version_created_at": "2026-12-16T18:31:27-08:00"
+  }
+}

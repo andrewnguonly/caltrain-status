@@ -2,7 +2,7 @@
   "service_name": "Caltrain",
   "overall_status": "critical",
   "status_message": "Effect: No Service | Cause: Technical Problem | Start: 12/13/26 7:59 AM | End: 12/13/26 9:16 AM",
-  "updated_at": "2026-12-16T09:28:56-08:00",
+  "updated_at": "2026-12-16T19:26:23-08:00",
   "active_incident_ids": [
     "inc-20261213T080029-cancelled-train-603-northbound-is-cancelled-train-605-will-a-hl8huuh7qrk8vmr6n1esxw-g",
     "inc-20261212T100626-cancelled-train-611-northbound-is-cancelled-train-613-will-a-fcrunu-btsmhvuxwhqv-8g-g",
@@ -55,6 +55,7 @@
     "inc-20260226T114010-delayed-train-123-is-delayed-by-45-minutes-uonpcax0qs6f8hmtyvpw0w-g",
     "inc-20260226T113910-delayed-train-123-is-delayed-by-45-minutes-pjgfxlj8slkaiim6nczmna-g",
     "inc-20260226T105912-delayed-train-123-is-delayed-by-30-minutes-e9bemsnuq8ubrul42hw-aq-g",
+    "inc-20261216T183127-delayed-train-425-northbound-is-running-about-33-minutes-lat-5bspuv3tw6e8ijlm4reyw-ge",
     "inc-20261216T050927-platform-change-train-503-northbound-will-depart-from-platfo-zh1ocsn6sgufo7veofbyca-g",
     "inc-20261216T045329-platform-change-train-103-northbound-will-depart-from-platfo-irdjuqiutxozginp9ulk2a-g",
     "inc-20261216T041331-platform-change-train-103-northbound-will-depart-from-platfo-5aajgzsdsykmg82ka1ipna-g",
@@ -3020,6 +3021,7 @@
     "data/incidents/2026-12/20261214T045627-platform-change-train-107-will-d-1gxtrq0asysq1i7ou-w-6g-g.json",
     "data/incidents/2026-12/20261216T041331-platform-change-train-103-northb-5aajgzsdsykmg82ka1ipna-g.json",
     "data/incidents/2026-12/20261216T045329-platform-change-train-103-northb-irdjuqiutxozginp9ulk2a-g.json",
-    "data/incidents/2026-12/20261216T050927-platform-change-train-503-northb-zh1ocsn6sgufo7veofbyca-g.json"
+    "data/incidents/2026-12/20261216T050927-platform-change-train-503-northb-zh1ocsn6sgufo7veofbyca-g.json",
+    "data/incidents/2026-12/20261216T183127-delayed-train-425-northbound-is--5bspuv3tw6e8ijlm4reyw-ge.json"
   ]
 }
