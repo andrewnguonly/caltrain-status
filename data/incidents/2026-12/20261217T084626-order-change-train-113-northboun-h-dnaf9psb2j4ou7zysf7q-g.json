@@ -1,0 +1,27 @@
+{
+  "schema": "incident-snapshot-v1",
+  "version_created_at": "2026-12-17T08:46:26-08:00",
+  "source_message_id": "<H-DnAf9pSB2J4OU7zYSf7Q@geopod-ismtpd-8>",
+  "incident": {
+    "id": "inc-20261217T084626-order-change-train-113-northbound-delayed-train-511-will-be--h-dnaf9psb2j4ou7zysf7q-g",
+    "title": "Order change Train 113 northbound delayed train 511 will be ahead of train 113",
+    "severity": "minor",
+    "status": "investigating",
+    "started_at": "2026-12-17T08:46:26-08:00",
+    "resolved_at": "2026-12-17T09:44:00-08:00",
+    "affected_segments": [
+      "Northbound"
+    ],
+    "summary": "Effect: Modified Service | Cause: Other Cause | Start: * End Date * | End: 12/17/26 9:44 AM",
+    "updates": [
+      {
+        "timestamp": "2026-12-17T08:46:26-08:00",
+        "state": "degraded",
+        "message": "Order change: Train 113 northbound delayed, train 511 will be ahead\r\n of train 113. | Effect: Modified Service | Cause: Other Cause",
+        "source_message_id": "<H-DnAf9pSB2J4OU7zYSf7Q@geopod-ismtpd-8>"
+      }
+    ],
+    "ingestion_key": "order-change-train-113-northbound-delayed-train-511-will-be-",
+    "version_created_at": "2026-12-17T08:46:26-08:00"
+  }
+}
