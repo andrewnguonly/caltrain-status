@@ -1,0 +1,27 @@
+{
+  "schema": "incident-snapshot-v1",
+  "version_created_at": "2026-12-17T15:48:27-08:00",
+  "source_message_id": "<nzyuKNFuTua8Whk4xStvOg@geopod-ismtpd-22>",
+  "incident": {
+    "id": "inc-20261217T154827-delayed-train-515-northbound-is-running-about-11-minutes-lat-nzyuknfutua8whk4xstvog-g",
+    "title": "Delayed Train 515 northbound is running about 11 minutes late approaching Redwood City",
+    "severity": "minor",
+    "status": "investigating",
+    "started_at": "2026-12-17T15:49:00-08:00",
+    "resolved_at": "2026-12-17T16:00:00-08:00",
+    "affected_segments": [
+      "Northbound"
+    ],
+    "summary": "Start: 12/17/26 3:49 PM | End: 12/17/26 4:00 PM",
+    "updates": [
+      {
+        "timestamp": "2026-12-17T15:48:27-08:00",
+        "state": "degraded",
+        "message": "Delayed: Train 515 northbound is running about 11 minutes late\r\n approaching Redwood City.",
+        "source_message_id": "<nzyuKNFuTua8Whk4xStvOg@geopod-ismtpd-22>"
+      }
+    ],
+    "ingestion_key": "delayed-train-515-northbound-is-running-about-11-minutes-lat",
+    "version_created_at": "2026-12-17T15:48:27-08:00"
+  }
+}
