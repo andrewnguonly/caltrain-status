@@ -1,0 +1,27 @@
+{
+  "schema": "incident-snapshot-v1",
+  "version_created_at": "2026-12-17T17:59:28-08:00",
+  "source_message_id": "<ehdC0AKgRrenRroA1tJEuA@geopod-ismtpd-4>",
+  "incident": {
+    "id": "inc-20261217T175928-delayed-train-149-northbound-is-running-about-10-minutes-lat-ehdc0akgrrenrroa1tjeua-g",
+    "title": "Delayed Train 149 northbound is running about 10 minutes late approaching South San Francisco",
+    "severity": "minor",
+    "status": "investigating",
+    "started_at": "2026-12-17T18:00:00-08:00",
+    "resolved_at": "2026-12-17T18:10:00-08:00",
+    "affected_segments": [
+      "Northbound"
+    ],
+    "summary": "Start: 12/17/26 6:00 PM | End: 12/17/26 6:10 PM",
+    "updates": [
+      {
+        "timestamp": "2026-12-17T17:59:28-08:00",
+        "state": "degraded",
+        "message": "Delayed: Train 149 northbound is running about 10 minutes late\r\n approaching South San Francisco.",
+        "source_message_id": "<ehdC0AKgRrenRroA1tJEuA@geopod-ismtpd-4>"
+      }
+    ],
+    "ingestion_key": "delayed-train-149-northbound-is-running-about-10-minutes-lat",
+    "version_created_at": "2026-12-17T17:59:28-08:00"
+  }
+}
