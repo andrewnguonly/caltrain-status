@@ -1,0 +1,27 @@
+{
+  "schema": "incident-snapshot-v1",
+  "version_created_at": "2026-12-21T16:42:27-08:00",
+  "source_message_id": "<T0mLpWldQZaCdG8U5Bl9tg@geopod-ismtpd-5>",
+  "incident": {
+    "id": "inc-20261221T164227-delayed-train-417-northbound-is-running-about-10-minutes-lat-t0mlpwldqzacdg8u5bl9tg-g",
+    "title": "Delayed Train 417 northbound is running about 10 minutes late approaching 22nd Street",
+    "severity": "minor",
+    "status": "investigating",
+    "started_at": "2026-12-21T16:47:00-08:00",
+    "resolved_at": "2026-12-21T16:57:00-08:00",
+    "affected_segments": [
+      "Northbound"
+    ],
+    "summary": "Start: 12/21/26 4:47 PM | End: 12/21/26 4:57 PM",
+    "updates": [
+      {
+        "timestamp": "2026-12-21T16:42:27-08:00",
+        "state": "degraded",
+        "message": "Delayed: Train 417 northbound is running about 10 minutes late\r\n approaching 22nd Street.",
+        "source_message_id": "<T0mLpWldQZaCdG8U5Bl9tg@geopod-ismtpd-5>"
+      }
+    ],
+    "ingestion_key": "delayed-train-417-northbound-is-running-about-10-minutes-lat",
+    "version_created_at": "2026-12-21T16:42:27-08:00"
+  }
+}

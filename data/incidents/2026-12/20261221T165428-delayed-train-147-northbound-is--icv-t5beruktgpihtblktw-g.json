@@ -1,0 +1,27 @@
+{
+  "schema": "incident-snapshot-v1",
+  "version_created_at": "2026-12-21T16:54:28-08:00",
+  "source_message_id": "<ICv-t5beRUKtgPIhTblKtw@geopod-ismtpd-1>",
+  "incident": {
+    "id": "inc-20261221T165428-delayed-train-147-northbound-is-running-about-10-minutes-lat-icv-t5beruktgpihtblktw-g",
+    "title": "Delayed Train 147 northbound is running about 10 minutes late approaching Palo Alto",
+    "severity": "minor",
+    "status": "investigating",
+    "started_at": "2026-12-21T16:55:00-08:00",
+    "resolved_at": "2026-12-21T17:05:00-08:00",
+    "affected_segments": [
+      "Northbound"
+    ],
+    "summary": "Start: 12/21/26 4:55 PM | End: 12/21/26 5:05 PM",
+    "updates": [
+      {
+        "timestamp": "2026-12-21T16:54:28-08:00",
+        "state": "degraded",
+        "message": "Delayed: Train 147 northbound is running about 10 minutes late\r\n approaching Palo Alto.",
+        "source_message_id": "<ICv-t5beRUKtgPIhTblKtw@geopod-ismtpd-1>"
+      }
+    ],
+    "ingestion_key": "delayed-train-147-northbound-is-running-about-10-minutes-lat",
+    "version_created_at": "2026-12-21T16:54:28-08:00"
+  }
+}

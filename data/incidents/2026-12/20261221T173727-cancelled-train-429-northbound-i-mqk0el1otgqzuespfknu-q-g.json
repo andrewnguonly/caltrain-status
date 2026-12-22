@@ -1,0 +1,27 @@
+{
+  "schema": "incident-snapshot-v1",
+  "version_created_at": "2026-12-21T17:37:27-08:00",
+  "source_message_id": "<mQK0el1OTgqZUEsPfKnU_Q@geopod-ismtpd-21>",
+  "incident": {
+    "id": "inc-20261221T173727-cancelled-train-429-northbound-is-cancelled-train-157-will-a-mqk0el1otgqzuespfknu-q-g",
+    "title": "Cancelled Train 429 northbound is cancelled Train 157 will accommodate passengers",
+    "severity": "critical",
+    "status": "investigating",
+    "started_at": "2026-12-21T17:37:27-08:00",
+    "resolved_at": "2026-12-21T19:53:00-08:00",
+    "affected_segments": [
+      "Northbound"
+    ],
+    "summary": "Effect: No Service | Cause: Other Cause | Start: * End Date * | End: 12/21/26 7:53 PM",
+    "updates": [
+      {
+        "timestamp": "2026-12-21T17:37:27-08:00",
+        "state": "critical",
+        "message": "Cancelled: Train 429 northbound is cancelled. Train 157 will\r\n accommodate passengers | Effect: No Service | Cause: Other Cause",
+        "source_message_id": "<mQK0el1OTgqZUEsPfKnU_Q@geopod-ismtpd-21>"
+      }
+    ],
+    "ingestion_key": "cancelled-train-429-northbound-is-cancelled-train-157-will-a",
+    "version_created_at": "2026-12-21T17:37:27-08:00"
+  }
+}
