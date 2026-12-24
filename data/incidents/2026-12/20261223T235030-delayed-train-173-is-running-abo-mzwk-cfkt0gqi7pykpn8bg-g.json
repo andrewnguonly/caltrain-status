@@ -1,0 +1,27 @@
+{
+  "schema": "incident-snapshot-v1",
+  "version_created_at": "2026-12-23T23:50:30-08:00",
+  "source_message_id": "<MZwK-CFKT0GqI7PykPn8Bg@geopod-ismtpd-2>",
+  "incident": {
+    "id": "inc-20261223T235030-delayed-train-173-is-running-about-15-minutes-late-mzwk-cfkt0gqi7pykpn8bg-g",
+    "title": "Delayed: Train 173 is running about 15 minutes late.",
+    "severity": "minor",
+    "status": "investigating",
+    "started_at": "2026-12-23T23:49:00-08:00",
+    "resolved_at": "2026-12-24T01:05:00-08:00",
+    "affected_segments": [
+      "System-wide"
+    ],
+    "summary": "Delayed | Effect: Significant Delays | Cause: Other Cause | Start: 12/23/26 11:49 PM | End: 12/24/26 1:05 AM",
+    "updates": [
+      {
+        "timestamp": "2026-12-23T23:50:30-08:00",
+        "state": "degraded",
+        "message": "Train 173 is running about 15 minutes late. | Effect: Significant Delays | Cause: Other Cause",
+        "source_message_id": "<MZwK-CFKT0GqI7PykPn8Bg@geopod-ismtpd-2>"
+      }
+    ],
+    "ingestion_key": "delayed-train-173-is-running-about-15-minutes-late",
+    "version_created_at": "2026-12-23T23:50:30-08:00"
+  }
+}
