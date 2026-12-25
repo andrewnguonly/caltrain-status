@@ -1,0 +1,27 @@
+{
+  "schema": "incident-snapshot-v1",
+  "version_created_at": "2026-12-25T09:53:30-08:00",
+  "source_message_id": "<t5b9yiEpT_WTX711kJOnJw@geopod-ismtpd-1>",
+  "incident": {
+    "id": "inc-20261225T095330-delayed-train-609-northbound-is-running-about-13-minutes-lat-t5b9yiept-wtx711kjonjw-g",
+    "title": "Delayed Train 609 northbound is running about 13 minutes late approaching Broadway",
+    "severity": "minor",
+    "status": "investigating",
+    "started_at": "2026-12-25T09:51:00-08:00",
+    "resolved_at": "2026-12-25T10:04:00-08:00",
+    "affected_segments": [
+      "Northbound"
+    ],
+    "summary": "Start: 12/25/26 9:51 AM | End: 12/25/26 10:04 AM",
+    "updates": [
+      {
+        "timestamp": "2026-12-25T09:53:30-08:00",
+        "state": "degraded",
+        "message": "Delayed: Train 609 northbound is running about 13 minutes late\r\n approaching Broadway.",
+        "source_message_id": "<t5b9yiEpT_WTX711kJOnJw@geopod-ismtpd-1>"
+      }
+    ],
+    "ingestion_key": "delayed-train-609-northbound-is-running-about-13-minutes-lat",
+    "version_created_at": "2026-12-25T09:53:30-08:00"
+  }
+}
