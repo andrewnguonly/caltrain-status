@@ -1,0 +1,27 @@
+{
+  "schema": "incident-snapshot-v1",
+  "version_created_at": "2026-12-28T08:52:30-08:00",
+  "source_message_id": "<NIR3Ww4SRgeCMq3CTOSz_Q@geopod-ismtpd-11>",
+  "incident": {
+    "id": "inc-20261228T085230-delayed-train-115-northbound-is-running-about-19-minutes-lat-nir3ww4srgecmq3ctosz-q-g",
+    "title": "Delayed Train 115 northbound is running about 19 minutes late approaching Sunnyvale",
+    "severity": "minor",
+    "status": "investigating",
+    "started_at": "2026-12-28T08:42:00-08:00",
+    "resolved_at": "2026-12-28T09:01:00-08:00",
+    "affected_segments": [
+      "Northbound"
+    ],
+    "summary": "Start: 12/28/26 8:42 AM | End: 12/28/26 9:01 AM",
+    "updates": [
+      {
+        "timestamp": "2026-12-28T08:52:30-08:00",
+        "state": "degraded",
+        "message": "Delayed: Train 115 northbound is running about 19 minutes late\r\n approaching Sunnyvale.",
+        "source_message_id": "<NIR3Ww4SRgeCMq3CTOSz_Q@geopod-ismtpd-11>"
+      }
+    ],
+    "ingestion_key": "delayed-train-115-northbound-is-running-about-19-minutes-lat",
+    "version_created_at": "2026-12-28T08:52:30-08:00"
+  }
+}

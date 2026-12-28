@@ -1,0 +1,27 @@
+{
+  "schema": "incident-snapshot-v1",
+  "version_created_at": "2026-12-28T08:58:28-08:00",
+  "source_message_id": "<-br78tzURx2YwKmd47oWhA@geopod-ismtpd-16>",
+  "incident": {
+    "id": "inc-20261228T085828-delayed-train-113-northbound-is-running-about-10-minutes-lat-br78tzurx2ywkmd47owha-ge",
+    "title": "Delayed Train 113 northbound is running about 10 minutes late approaching San Bruno",
+    "severity": "minor",
+    "status": "investigating",
+    "started_at": "2026-12-28T08:57:00-08:00",
+    "resolved_at": "2026-12-28T09:07:00-08:00",
+    "affected_segments": [
+      "Northbound"
+    ],
+    "summary": "Start: 12/28/26 8:57 AM | End: 12/28/26 9:07 AM",
+    "updates": [
+      {
+        "timestamp": "2026-12-28T08:58:28-08:00",
+        "state": "degraded",
+        "message": "Delayed: Train 113 northbound is running about 10 minutes late\r\n approaching San Bruno.",
+        "source_message_id": "<-br78tzURx2YwKmd47oWhA@geopod-ismtpd-16>"
+      }
+    ],
+    "ingestion_key": "delayed-train-113-northbound-is-running-about-10-minutes-lat",
+    "version_created_at": "2026-12-28T08:58:28-08:00"
+  }
+}
