@@ -2,7 +2,7 @@
   "service_name": "Caltrain",
   "overall_status": "critical",
   "status_message": "Effect: No Service | Cause: Technical Problem | Start: 12/30/26 6:49 AM | End: 12/30/26 9:30 AM",
-  "updated_at": "2026-12-30T17:27:15-08:00",
+  "updated_at": "2026-12-31T00:17:58-08:00",
   "active_incident_ids": [
     "inc-20261230T065226-cancelled-train-409-northbound-is-cancelled-train-113-will-a-thb8yesntbel1oiha4dbxa-g",
     "inc-20261230T065128-cancelled-train-119-northbound-is-cancelled-train-113-will-a-mjjevcx5sdsairef6s1pca-g",
@@ -61,6 +61,8 @@
     "inc-20260226T114010-delayed-train-123-is-delayed-by-45-minutes-uonpcax0qs6f8hmtyvpw0w-g",
     "inc-20260226T113910-delayed-train-123-is-delayed-by-45-minutes-pjgfxlj8slkaiim6nczmna-g",
     "inc-20260226T105912-delayed-train-123-is-delayed-by-30-minutes-e9bemsnuq8ubrul42hw-aq-g",
+    "inc-20261230T231729-delayed-train-171-northbound-is-running-about-38-minutes-lat-us7kqincqzwzpfsstdfeua-g",
+    "inc-20261230T185527-delayed-train-429-northbound-is-running-about-10-minutes-lat-g1qtllklsmgmprqfpjbmiw-g",
     "inc-20261230T155427-delayed-train-417-northbound-is-running-about-10-minutes-lat-w8huryygqjytltzonvhazw-g",
     "inc-20261230T085127-delayed-train-113-northbound-is-running-about-10-minutes-lat-ri-ops-7sle-zzdkyw9cia-g",
     "inc-20261230T083728-delayed-train-111-northbound-is-running-about-22-minutes-lat-vxrrwyjrryqjy1ndb5h4aq-g",
@@ -3212,6 +3214,8 @@
     "data/incidents/2026-12/20261230T075228-delayed-train-111-northbound-is--rroe3ay3rfahq8-jrycftw-g.json",
     "data/incidents/2026-12/20261230T083728-delayed-train-111-northbound-is--vxrrwyjrryqjy1ndb5h4aq-g.json",
     "data/incidents/2026-12/20261230T085127-delayed-train-113-northbound-is--ri-ops-7sle-zzdkyw9cia-g.json",
-    "data/incidents/2026-12/20261230T155427-delayed-train-417-northbound-is--w8huryygqjytltzonvhazw-g.json"
+    "data/incidents/2026-12/20261230T155427-delayed-train-417-northbound-is--w8huryygqjytltzonvhazw-g.json",
+    "data/incidents/2026-12/20261230T185527-delayed-train-429-northbound-is--g1qtllklsmgmprqfpjbmiw-g.json",
+    "data/incidents/2026-12/20261230T231729-delayed-train-171-northbound-is--us7kqincqzwzpfsstdfeua-g.json"
   ]
 }
