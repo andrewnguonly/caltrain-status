@@ -1,0 +1,27 @@
+{
+  "schema": "incident-snapshot-v1",
+  "version_created_at": "2026-12-31T16:13:27-08:00",
+  "source_message_id": "<JtvHUfdeRLOHZPffVoatgQ@geopod-ismtpd-6>",
+  "incident": {
+    "id": "inc-20261231T161327-delayed-train-145-northbound-is-running-about-10-minutes-lat-jtvhufderlohzpffvoatgq-g",
+    "title": "Delayed Train 145 northbound is running about 10 minutes late approaching Mountain View",
+    "severity": "minor",
+    "status": "investigating",
+    "started_at": "2026-12-31T16:16:00-08:00",
+    "resolved_at": "2026-12-31T16:26:00-08:00",
+    "affected_segments": [
+      "Northbound"
+    ],
+    "summary": "Start: 12/31/26 4:16 PM | End: 12/31/26 4:26 PM",
+    "updates": [
+      {
+        "timestamp": "2026-12-31T16:13:27-08:00",
+        "state": "degraded",
+        "message": "Delayed: Train 145 northbound is running about 10 minutes late\r\n approaching Mountain View.",
+        "source_message_id": "<JtvHUfdeRLOHZPffVoatgQ@geopod-ismtpd-6>"
+      }
+    ],
+    "ingestion_key": "delayed-train-145-northbound-is-running-about-10-minutes-lat",
+    "version_created_at": "2026-12-31T16:13:27-08:00"
+  }
+}
